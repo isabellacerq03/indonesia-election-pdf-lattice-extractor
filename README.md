@@ -74,7 +74,7 @@ Key design choices:
 ## 3. Data Sources and Project Context
 This repository grew out of a group independent study at Brown University (Fall 2025) focused on extracting **district and subdistrict–level results from the 2024 Indonesian elections**. We were given scanned result forms and tasked with building code to read non-OCR tabular data, reconstruct the tables, and export them to analysis-ready CSVs.
 ### 3.1 Indonesian Election Archive (IEA)
-The work was conducted in collaboration with the **Indonesia Election Archive (IEA)**, a longitudinal database of Indonesian election institutions, candidates, and results. We accessed sample 2024 result forms through **Professor Jóhanna K. Birnir** (Lionel Bauman Professor of Politics, Department of Government and Politics, University of Maryland), who leads the IEA project.
+The work was conducted in collaboration with the **Indonesia Election Archive (IEA)**, a longitudinal database of Indonesian election institutions, candidates, and results built by a team of scholars and democratic NGO practitioners from Indonesia and the United States. Through this collaboration, we accessed sample 2024 result forms to develop and test the extraction pipeline.
 Relevant links:
 - IEA description: https://rdcu.be/ez4sj   
 - IEA site (future releases may incorporate this code): https://jkbirnir.github.io/IEA/
