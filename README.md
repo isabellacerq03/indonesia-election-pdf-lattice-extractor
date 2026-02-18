@@ -74,7 +74,7 @@ Key design choices:
 ## 3. Data Sources and Project Context
 This repository grew out of a group independent study at Brown University (Fall 2025) focused on extracting **district and subdistrict–level results from the 2024 Indonesian elections**. We were given scanned result forms and tasked with building code to read non-OCR tabular data, reconstruct the tables, and export them to analysis-ready CSVs.
 ### 3.1 Indonesian Election Archive (IEA)
-The work was conducted in collaboration with the **Indonesia Election Archive (IEA)**, a longitudinal database of Indonesian election institutions, candidates, and results.[web:35][web:47] We accessed sample 2024 result forms through **Professor Jóhanna K. Birnir** (Lionel Bauman Professor of Politics, Department of Government and Politics, University of Maryland), who leads the IEA project.
+The work was conducted in collaboration with the **Indonesia Election Archive (IEA)**, a longitudinal database of Indonesian election institutions, candidates, and results. We accessed sample 2024 result forms through **Professor Jóhanna K. Birnir** (Lionel Bauman Professor of Politics, Department of Government and Politics, University of Maryland), who leads the IEA project.
 Relevant links:
 - IEA description: https://rdcu.be/ez4sj   
 - IEA site (future releases may incorporate this code): https://jkbirnir.github.io/IEA/
@@ -86,7 +86,7 @@ Indonesia’s decentralized elections generate rich but fragmented data, often l
 This repository contributes:
 - A **Colab-based extraction workflow** tuned to Indonesian election forms (page filtering, two-pass lattice detection, cleaning, and CSV export).
 - Outputs designed to align with the IEA data model for future integration.
-- A teaching-oriented codebase used to train student researchers in reproducible election data workflows. We presented the methods and results to Professor Birnir and collaborators as part of the IEA’s ongoing development.[web:35][web:39][web:42]
+- A teaching-oriented codebase used to train student researchers in reproducible election data workflows. We presented the methods and results to Professor Birnir and collaborators as part of the IEA’s ongoing development.
 ### 3.5 Support at Brown
 This project was supervised as a group independent study by **Professor Dawn Brancati** (Brown University), who helped shape the core research question, its relevance for democratic accountability and election integrity, and facilitated our connection to the **Indonesia Election Archive (IEA)** team.
 We also received guidance from **Brown University’s social science data librarians** in the Brown University Library, who advised on data organization, documentation, and reuse for social science research projects.
@@ -124,8 +124,7 @@ Python dependencies (installed automatically in Colab):
 - `numpy`
 - `tabulate`
 ### 5.2 Run the notebook
-1. Open the main notebook in Colab (link here once you push it):  
-   `notebooks/camelot_lattice_extractor.ipynb`
+1. Open the main notebook in Colab: https://colab.research.google.com/drive/1aUqW_c8jnj8HjiDvBMxqNs3Dn4e9hkvC?usp=sharing 
 2. Run the setup cells to install dependencies and create directories.
 3. Upload your PDFs when prompted.
 4. Run the extraction cells.
